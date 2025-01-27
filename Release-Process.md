@@ -1,5 +1,3 @@
-# Release Process
-
 1. Increment version number as appropriate in `Cargo.toml`
 2. Draft a new release https://github.com/NREL/ninterp/releases/new
 3. Tag release with new version number
