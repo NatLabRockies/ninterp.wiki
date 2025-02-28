@@ -9,3 +9,4 @@
   - This probably necessitates automating (perhaps via compile-time checks) validation of strategy/extrapolate, which is a benefit
 - `ValidationError::StrategySelection(String)` -> `ValidationError::StrategySelection(Strategy)`
 - `ValidationError::ExtrapolationSelection(String)` -> `ValidationError::ExtrapolateSelection(Extrapolate)`
+- Rename `ValidationError` to `ValidateError`?
