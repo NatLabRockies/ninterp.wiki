@@ -12,15 +12,15 @@
 - `ValidationError::StrategySelection(String)` ->
 
   ```rust
-  #[error("selected `Strategy` variant is unimplemented for Interpolator variant")]
+  #[error("selected variant is unimplemented for Interpolator variant")]
   StrategySelection(Strategy),
   ```
 
 - `ValidationError::ExtrapolationSelection(String)` ->
 
   ```rust
-  #[error("selected `Extrapolate` variant is unimplemented for Interpolator variant")]
-  ExtrapolationSelection(Extrapolate),
+  #[error("selected variant is unimplemented for Interpolator variant")]
+  ExtrapolateSelection(Extrapolate),
   ```
 
 - Rename `ValidationError` to `ValidateError`?
