@@ -1,5 +1,4 @@
 ### Planned Features
-- N-D linear extrapolation
 
 - New interpolation strategies:
 
