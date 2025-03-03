@@ -13,6 +13,8 @@
 - Plan for downstream custom strategies, may require extensive restructuring
   - This probably necessitates automating (perhaps via compile-time checks) validation of strategy/extrapolate, which is a benefit
 
+- `Extrapolate::FillValue(f64)` -> `Extrapolate::Fill(f64)`? not sure which is 'better'
+
 - `ValidationError::StrategySelection(String)` ->
 
   ```rust
